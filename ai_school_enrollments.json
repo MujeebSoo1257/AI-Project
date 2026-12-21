@@ -1,0 +1,40 @@
+{
+  "AI20260521441": {
+    "AI1001": {
+      "enrollment_date": "2026-05-21",
+      "status": "Active",
+      "grade": "A",
+      "attendance": 15,
+      "progress": 100,
+      "assignments": [],
+      "exams": []
+    },
+    "AI1002": {
+      "enrollment_date": "2026-05-21",
+      "status": "Active",
+      "grade": null,
+      "attendance": 10,
+      "progress": 50,
+      "assignments": [],
+      "exams": []
+    },
+    "AI1003": {
+      "enrollment_date": "2026-05-21",
+      "status": "Active",
+      "grade": "A",
+      "attendance": 10,
+      "progress": 100,
+      "assignments": [],
+      "exams": []
+    },
+    "AI1004": {
+      "enrollment_date": "2026-05-21",
+      "status": "Active",
+      "grade": null,
+      "attendance": 10,
+      "progress": 0,
+      "assignments": [],
+      "exams": []
+    }
+  }
+}

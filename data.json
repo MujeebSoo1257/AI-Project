@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "phone": "+1 234-567-8900",
+    "department": "IT",
+    "salary": "75000",
+    "date": "2026-05-20 21:21:28"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "phone": "+1 234-567-8901",
+    "department": "HR",
+    "salary": "65000",
+    "date": "2026-05-20 21:21:28"
+  }
+]

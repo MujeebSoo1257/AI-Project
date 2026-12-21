@@ -1,0 +1,26 @@
+{
+  "Artificial Intelligence": {
+    "joined_date": "2026-05-21 16:37:18",
+    "status": "active",
+    "details": {
+      "duration": "6 months",
+      "fee": "$599",
+      "level": "Advanced",
+      "prerequisites": "Python Basics",
+      "category": "AI & Data Science"
+    },
+    "progress": "0%"
+  },
+  "Machine Learning": {
+    "joined_date": "2026-05-21 17:04:06",
+    "status": "active",
+    "details": {
+      "duration": "5 months",
+      "fee": "$549",
+      "level": "Advanced",
+      "prerequisites": "Python, Mathematics",
+      "category": "AI & Data Science"
+    },
+    "progress": "0%"
+  }
+}
